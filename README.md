@@ -1,6 +1,6 @@
+<img src="https://github.com/rodriguezemir/rodriguezemir/blob/main/banner.jpg?raw=true" width=100%>
 <div align="center">
   <h1>Hi, I'm Emir 👋</h1>
-  <img src="https://github.com/rodriguezemir/rodriguezemir/blob/main/banner.jpg?raw=true" width=100%>
   <h3>Backend Developer — APIs, Authentication & Software Architecture</h3>
 
   <p>
